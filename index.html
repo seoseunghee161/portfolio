@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seungheeni</title>
+    <link rel="icon" href="images/gemini.png">
+
+    <!--글꼴, 라이브러리css, css등 추가(11/30)-->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<!--header에 있는 로고/메뉴/햄버거 넣기(11/30)-->
+<body>
+    <header class = "header">
+        <div class = "header-left">
+            <button type="button" class = "menu-btn" aria-label = "메뉴 열기" aria-expanded = "false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <a href = "#hero" class = "logo">
+                <img src = "images/gemini.png" alt = "홈페이지 로고">
+                <span>Seungheeni</span>
+            </a>
+        </div>
+
+        <nav class = "nav">
+            <ul>
+                <li><a href = "#about">About</a></li>
+                <li><a href = "#projects">Projects</a></li>
+                <li><a href = "#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <!--검색창 느낌으로, 마우스 호버시 추천 검색어 뜨게 (11/30)-->
+        <section id = "hero" class = "hero">
+            <div class = "home-view">
+                <h1 class = "greeting"><span class = "gradient-text">어떤 서비스 기획자가 필요하세요?</span></h1>
+                <div class = "search-box">
+                    <form class = "search-form">
+                        <input type = "text" class = "search-input" placeholder = "Seungheeni에게 물어보기" aria-label="검색어 입력">
+                        <button type = "submit" class = "send-btn" aria-label = "보내기">
+                        </button>
+                    </form>
+
+                    <ul class = "suggest-list">
+                        <li class = "suggest-label">추천 검색어</li>
+                        <li>
+                            <button type = "button" class = "suggest-item">
+                                <span class = "suggest-icon">🔍</span>
+                                <span class = "suggest-text">인문 맥락과 공학 이해를 바탕으로 창의적인 작업을 하는 융합형 인재를 찾고 있어요.</span>
+                            </button>
+                        </li>
+                    </ul>
+                </div>
+                <p class = "hero-intro">인문 맥락과 공학 이해를 바탕으로 서비스를 만드는 <strong>서승희</strong>입니다.</p>
+
+            </div>
+
+            <!--추천 검색어 클릭하면 넘어가는 화면 수정 필요(12/1)-->
+
+            <div class = "chat-view is-hidden">
+                <p class = "user-bubble"></p>
+
+                <div class = "chat-answer">
+                    <img src = "images/gemini.png" alt = "답변 로고" class = "answer-logo">
+                    <div class = "answer-body">
+                        <p class = "thinking">답을 찾는 중...</p>
+                        <p class = "answer-text"></p>
+                        <div class = "answer-more">
+                            <p class = "answer-sub">당신이 원하던 서비스 기획자 <strong>서승희</strong>입니다.</p>
+                            <div class = "answer-actions">
+                                <a href = "#about" class = "chip-btn">About</a>
+                                <a href = "#projects" class = "chip-btn">Projects</a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--about, education, interest, skills 등 이어서(12/1)-->
+        <section id = "about" class = "section">
+            <p class = "section-label" data-aos = "fade-up">About</p>
+            <h2 class = "section-title" data-aos = "fade-up">
+                <span class = "gradient-text">인문 맥락</span>과 <span class = "gradient-text">공학 이해</span>를 바탕으로<br>서비스를 만듭니다.
+            </h2>
+            <p class = "about-text" data-aos = "fade-up">안녕하세요, 서비스 기획자를 꿈꾸고 있는 서승희입니다.</p>
+
+            <div class = "about-grid">
+                <div class = "about-card" data-aos = "fade-up">
+                    <h3>Education</h3>
+                    <ul class = "info-list">
+                        <li><span>성신여자대학교 서비스디자인공학과 졸업 예정 (2027.02)</span></li>
+                        <li><span>성신여자대학교 영어영문학과・일어일문학과 부전공</span></li>
+                    </ul>
+                </div>
+
+                <div class = "about-card" data-aos = "fade-up" data-aos-delay = "100">
+                    <h3>Interest</h3>
+                    <ul class = "chip-list">
+                        <li>서비스 기획</li>
+                        <li>서비스 리서치</li>
+                        <li>e-sports</li>
+                        <li>팬덤 플랫폼</li>
+                    </ul>
+                </div>
+
+                <section id = "skills" class = "about-card" data-aos = "fade-up" data-aos-delay = "200">
+                    <h3>Skills</h3>
+                    <ul class = "chip-list">
+                        <li>Python</li>
+                        <li>HTML, CSS, JavaScript</li>
+                        <li>Figma</li>
+                    </ul>
+                </section>
+            </div>
+        </section>
+
+        <!--project한거 넣고 전부 한눈에 보여주기 or 클릭시 변하는 거? 선택해서 넣기 (12/2)-->
+        <section id = "projects" class = "section">
+            <p class = "section-label" data-aos = "fade-up">Projects</p>
+            <h2 class = "section-title" data-aos = "fade-up">이런 작업을 했어요.</h2>
+
+            <div class = "cards">
+                <article class = "card" data-aos = "fade-up">
+                    <img src = "images/dsus/d1.png" alt = "2026 DSUS 발표 표지" class = "card-img">
+                    <div class = "card-body">
+                        <h3>2026 DSUS</h3>
+                        <p>'사회적 맥락 시각화 인터페이스가 일본어 비즈니스 경어 내재화에 미치는 효과 연구' 논문의 제1저자로 2026 DSUS에 참가하였습니다.</p>
+                        <button type = "button" class = "open-modal" data-target = "modal-dsus">View more</button>
+                    </div>
+                </article>
+
+                <article class = "card" data-aos = "fade-up" data-aos-delay = "100">
+                    <img src = "images/kitkat/k1.png" alt = "일본의 킷캣 마케팅 전략 발표 표지" class = "card-img">
+                    <div class = "card-body">
+                        <h3>2026 실용일본어특강</h3>
+                        <p>2026 실용일본어특강에서 '일본의 킷캣 마케팅 전략'에 대한 발표를 진행하였습니다.</p>
+                        <button type = "button" class = "open-modal" data-target = "modal-kitkat">View more</button>
+                    </div>
+                </article>
+
+                <article class = "card" data-aos = "fade-up" data-aos-delay = "200">
+                    <img src = "images/zoom/z1.png" alt = "Zoom UX 라이팅 발표 표지" class = "card-img">
+                    <div class = "card-body">
+                        <h3>2026 UX/디자인 라이팅</h3>
+                        <p>2026 UX/디자인 라이팅에서 'Zoom UX 라이팅'에 대한 발표를 진행하였습니다.</p>
+                        <button type = "button" class = "open-modal" data-target = "modal-zoom">View more</button>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!--contact 작업 (12/2)-->
+
+        <section id = "contact" class = "section contact">
+            <p class = "section-label" data-aos = "fade-up">Contact</p>
+            <h2 class = "contact-title" data-aos = "fade-up"><span class = "gradient-text">Please contact me!</span></h2>
+            <a href = "mailto:seoseunghee161@gmail.com" class = "email" data-aos = "fade-up">
+                seoseunghee161@gmail.com
+            </a>
+        </section>
+    </main>
+
+    <!--footer작업 (12/2)-->
+    <footer class = "footer">
+        <p>&copy;2026 Seoseunghee</p>
+    </footer>
+
+    <!--modal 작업 (12/2~)-->
+    <div class = "modal" id = "modal-dsus">
+        <div class = "modal-box">
+            <button type = "button" class = "close-modal">&times;</button>
+            <div class = "swiper">
+                <div class = "swiper-wrapper">
+                    <div class = "swiper-slide"><img src = "images/dsus/d1.png" alt = "표지"></div>
+                    <div class = "swiper-slide"><img src = "images/dsus/d2.png" alt = "시스템 구조"></div>
+                    <div class = "swiper-slide"><img src = "images/dsus/d3.png" alt = "조건별 흐름"></div>
+                    <div class = "swiper-slide"><img src = "images/dsus/d4.png" alt = "인터페이스 1"></div>
+                    <div class = "swiper-slide"><img src = "images/dsus/d5.png" alt = "인터페이스 2"></div>
+                    <div class = "swiper-slide"><img src = "images/dsus/d6.png" alt = "인터페이스 3"></div>
+                    <div class = "swiper-slide"><img src = "images/dsus/d7.png" alt = "인터페이스 4"></div>
+                    <div class = "swiper-slide"><img src = "images/dsus/d8.png" alt = "음성 롤플레잉과 교정 힌트"></div>
+                    <div class = "swiper-slide"><img src = "images/dsus/d9.png" alt = "실험 결과"></div>
+                </div>
+                <div class = "swiper-button-prev"></div>
+                <div class = "swiper-button-next"></div>
+                <div class = "swiper-pagination"></div>
+            </div>
+            <h3>2026 DSUS</h3>
+            <p>'사회적 맥락 시각화 인터페이스가 일본어 비즈니스 경어 내재화에 미치는 효과 연구' 논문의 제1저자로 2026 DSUS에 참가하였습니다.</p>
+        </div>
+    </div>
+
+    <div class = "modal" id = "modal-kitkat">
+        <div class = "modal-box">
+            <button type = 'button' class = "close-modal">&times;</button>
+            <div class = "swiper">
+                <div class = "swiper-wrapper">
+                    <div class = "swiper-slide"><img src = "images/kitkat/k1.png" alt = "표지"></div>
+                    <div class = "swiper-slide"><img src = "images/kitkat/k2.png" alt = "이름을 활용한 마케팅"></div>
+                    <div class = "swiper-slide"><img src = "images/kitkat/k3.png" alt = "다양한 맛을 활용한 마케팅 1"></div>
+                    <div class = "swiper-slide"><img src = "images/kitkat/k4.png" alt = "다양한 맛을 활용한 마케팅 2"></div>
+                    <div class = "swiper-slide"><img src = "images/kitkat/k5.png" alt = "다양한 맛을 활용한 마케팅 3"></div>
+                    <div class = "swiper-slide"><img src = "images/kitkat/k6.png" alt = "지역 한정 마케팅"></div>
+                    <div class = "swiper-slide"><img src = "images/kitkat/k7.png" alt = "유니크한 한정 제품 마케팅"></div>
+                </div>
+                <div class = "swiper-button-prev"></div>
+                <div class = "swiper-button-next"></div>
+                <div class = "swiper-pagination"></div>
+            </div>
+            <h3>2026 실용일본어특강</h3>
+            <p>2026 실용일본어특강에서 '일본의 킷캣 마케팅 전략'에 대한 발표를 진행하였습니다.</p>
+        </div>
+    </div>
+
+    <div class = "modal" id = "modal-zoom">
+        <div class = "modal-box">
+            <button type = "button" class = "close-modal">&times;</button>
+            <div class = "swiper">
+                <div class = "swiper-wrapper">
+                    <div class = "swiper-slide"><img src = "images/zoom/z1.png" alt = "표지"></div>
+                    <div class = "swiper-slide"><img src = "images/zoom/z2.png" alt = "화이트보드의 UX 라이팅 1"></div>
+                    <div class = "swiper-slide"><img src = "images/zoom/z3.png" alt = "화이트보드의 UX 라이팅 2"></div>
+                    <div class = "swiper-slide"><img src = "images/zoom/z4.png" alt = "스케줄러의 UX 라이팅 1"></div>
+                    <div class = "swiper-slide"><img src = "images/zoom/z5.png" alt = "스케줄러의 UX 라이팅 2"></div>
+                </div>
+                <div class = "swiper-button-prev"></div>
+                <div class = "swiper-button-next"></div>
+                <div class = "swiper-pagination"></div>
+            </div>
+            <h3>2026 UX/디자인 라이팅</h3>
+            <p>2026 UX/디자인 라이팅에서 'Zoom UX 라이팅'에 대한 발표를 진행하였습니다.</p>
+        </div>
+    </div>
+
+    <!--라이브러리 js 제작 (12/3)-->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
